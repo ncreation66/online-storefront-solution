@@ -1,0 +1,26 @@
+[project]
+name = "online-storefront-backend"
+version = "0.1.0"
+description = "Backend API for the Online Storefront Solution capstone project."
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi",
+  "uvicorn[standard]",
+  "pydantic",
+  "pydantic-settings",
+  "sqlalchemy",
+  "psycopg2-binary",
+  "python-jose[cryptography]",
+  "passlib[bcrypt]",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest",
+  "httpx",
+]
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
